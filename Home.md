@@ -1,5 +1,4 @@
 
 ***
-Welcome to the teste wiki!
+Este é o Guia de atividades do LAMFO para os pesquisadores do laboratório.
 
-#teste 
